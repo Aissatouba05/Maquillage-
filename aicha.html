@@ -1,0 +1,278 @@
+<!-- <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Présentation du Restaurant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        header img {
+            max-width: 150px;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        th {
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>[translate:Le Gourmet du Marché]</h1>
+        <img src="logo-restaurant.jpg" alt="[translate:Logo du restaurant Le Gourmet du Marché]" />
+    </header>
+
+    <section>
+        <h2>[translate:Menu]</h2>
+        <h3>[translate:Plats principaux]</h3>
+        <ul>
+            <li>[translate:Steak grillé aux herbes]</li>
+            <li>[translate:Poisson du jour avec légumes saisonniers]</li>
+            <li>[translate:Risotto crémeux aux champignons]</li>
+            <li>[translate:Salade César]</li>
+        </ul>
+
+        <h3>[translate:Desserts préférés]</h3>
+        <ol>
+            <li>[translate:Crème brûlée]</li>
+            <li>[translate:Tarte Tatin]</li>
+            <li>[translate:Mousse au chocolat]</li>
+            <li>[translate:Profiteroles au chocolat]</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>[translate:Informations]</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>[translate:Jours]</th>
+                    <th>[translate:Horaires d’ouverture]</th>
+                    <th>[translate:Prix moyen par plat]</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>[translate:Lundi - Vendredi]</td>
+                    <td>[translate:12h00 - 14h30 / 19h00 - 22h30]</td>
+                    <td>25€</td>
+                </tr>
+                <tr>
+                    <td>[translate:Samedi]</td>
+                    <td>[translate:12h00 - 15h00 / 19h00 - 23h00]</td>
+                    <td>28€</td>
+                </tr>
+                <tr>
+                    <td>[translate:Dimanche]</td>
+                    <td>[translate:12h00 - 15h00]</td>
+                    <td>22€</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Présentation du Restaurant</title>
+    <style>
+        /* Styles généraux */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff8f0;
+            color: #333;
+        }
+        /* En-tête */
+        header {
+            background-color: #bc6c25;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            position: relative;
+        }
+        header h1 {
+            margin: 0.1em 0;
+            font-size: 2.5rem;
+            font-family: 'Georgia', serif;
+            letter-spacing: 2px;
+        }
+        header img.logo {
+            max-width: 120px;
+            margin-top: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+        }
+        /* Section menu avec image */
+        section#menu {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 0 auto 60px auto;
+            background-color: #f9f1eb;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-radius: 12px;
+        }
+        section#menu h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            text-align: center;
+            color: #bc6c25;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+        section#menu h3 {
+            margin-top: 30px;
+            font-size: 1.5rem;
+            color: #a3520e;
+        }
+        ul, ol {
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 20px;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: #4a3c31;
+        }
+        /* Image décorative dans la section menu */
+        section#menu img.menu-photo {
+            display: block;
+            max-width: 500px;
+            margin: 25px auto 0 auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(188, 108, 37, 0.4);
+        }
+        /* Section informations */
+        section#infos {
+            max-width: 800px;
+            margin: 0 auto 60px auto;
+            padding: 30px 20px;
+        }
+        section#infos h2 {
+            color: #bc6c25;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #fff;
+        }
+        th, td {
+            padding: 14px 20px;
+            border-bottom: 1px solid #e5d8c4;
+            text-align: center;
+        }
+        th {
+            background-color: #bc6c25;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        /* Responsive */
+        @media (max-width: 600px) {
+            ul, ol {
+                max-width: 100%;
+                padding-left: 15px;
+            }
+            header h1 {
+                font-size: 1.8rem;
+            }
+            section#menu img.menu-photo {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>[translate:Le Gourmet du Marché]</h1>
+        <img class="logo" src="logo-restaurant.jpg" alt="[translate:Logo du restaurant Le Gourmet du Marché]" />
+    </header>
+
+    <section id="menu">
+        <h2>[translate:Menu]</h2>
+        <h3>[translate:Plats principaux]</h3>
+        <ul>
+            <li>[translate:Steak grillé aux herbes]</li>
+            <li>[translate:Poisson du jour avec légumes saisonniers]</li>
+            <li>[translate:Risotto crémeux aux champignons]</li>
+            <li>[translate:Salade César]</li>
+        </ul>
+
+        <h3>[translate:Desserts préférés]</h3>
+        <ol>
+            <li>[translate:Crème brûlée]</li>
+            <li>[translate:Tarte Tatin]</li>
+            <li>[translate:Mousse au chocolat]</li>
+            <li>[translate:Profiteroles au chocolat]</li>
+        </ol>
+        <img class="menu-photo" src="restaurant-dishes.jpg" alt="[translate:Assortiment de plats du restaurant]" />
+    </section>
+
+    <section id="infos">
+        <h2>[translate:Informations]</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>[translate:Jours]</th>
+                    <th>[translate:Horaires d’ouverture]</th>
+                    <th>[translate:Prix moyen par plat]</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>[translate:Lundi - Vendredi]</td>
+                    <td>[translate:12h00 - 14h30 / 19h00 - 22h30]</td>
+                    <td>25€</td>
+                </tr>
+                <tr>
+                    <td>[translate:Samedi]</td>
+                    <td>[translate:12h00 - 15h00 / 19h00 - 23h00]</td>
+                    <td>28€</td>
+                </tr>
+                <tr>
+                    <td>[translate:Dimanche]</td>
+                    <td>[translate:12h00 - 15h00]</td>
+                    <td>22€</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>
+
